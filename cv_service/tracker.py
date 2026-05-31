@@ -18,6 +18,7 @@ sys.path.append(
 
 from backend import store_state
 
+
 # --- Configuration ---
 VIDEO_PATH = "../data/store.mp4"
 QUEUE_X1, QUEUE_Y1 = 900, 250

@@ -3,7 +3,8 @@ import axios from "axios";
 import OccupancyChart from "./components/OccupancyChart";
 import "./App.css";
  
-const API_BASE_URL = "http://127.0.0.1:8000";
+const API_BASE_URL =
+  "https://store-intelligence-system-zpww.onrender.com";
  
 function App() {
   const [dashboardData, setDashboardData] = useState({
