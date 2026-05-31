@@ -1,0 +1,28 @@
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# React
+node_modules/
+dist/
+
+# Models
+*.pt
+
+# Environment
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+data/
+*.mp4
+*.pt
+venv/
+node_modules/

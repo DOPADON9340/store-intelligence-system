@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+opencv-python
+ultralytics
+supervision
+sqlalchemy
+psycopg2-binary
+kafka-python
+numpy
+pandas

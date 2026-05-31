@@ -1,0 +1,29 @@
+
+services:
+
+  postgres:
+    image: postgres:16
+    container_name: store_postgres
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: Patel@1234
+      POSTGRES_DB: store_intelligence
+    ports:
+      - "5432:5432"
+
+  backend:
+    build: ./backend
+    container_name: store_backend
+    ports:
+      - "8000:8000"
+    depends_on:
+      - postgres
+
+  frontend:
+    build: ./dashboard
+    container_name: store_frontend
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+
